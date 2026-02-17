@@ -1,0 +1,1711 @@
+{
+	"info": {
+		"_postman_id": "2109e2df-56f3-4adb-8fb6-c6df63de5112",
+		"name": "MinSalud.SIIFA.API.Factura",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "6259064"
+	},
+	"item": [
+		{
+			"name": "api",
+			"item": [
+				{
+					"name": "Factura",
+					"item": [
+						{
+							"name": "{IdFactura}",
+							"item": [
+								{
+									"name": "/api/Factura/:IdFactura",
+									"request": {
+										"method": "GET",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "text/plain"
+											}
+										],
+										"url": {
+											"raw": "{{baseUrl}}/api/Factura/:IdFactura",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"api",
+												"Factura",
+												":IdFactura"
+											],
+											"variable": [
+												{
+													"key": "IdFactura",
+													"value": "15041647",
+													"description": "(Required) "
+												}
+											]
+										}
+									},
+									"response": [
+										{
+											"name": "Success",
+											"originalRequest": {
+												"method": "GET",
+												"header": [
+													{
+														"key": "Accept",
+														"value": "text/plain"
+													},
+													{
+														"key": "Authorization",
+														"value": "Bearer <token>",
+														"description": "Added as a part of security scheme: bearer"
+													}
+												],
+												"url": {
+													"raw": "{{baseUrl}}/api/Factura/:IdFactura",
+													"host": [
+														"{{baseUrl}}"
+													],
+													"path": [
+														"api",
+														"Factura",
+														":IdFactura"
+													],
+													"variable": [
+														{
+															"key": "IdFactura"
+														}
+													]
+												}
+											},
+											"status": "OK",
+											"code": 200,
+											"_postman_previewlanguage": "json",
+											"header": [
+												{
+													"key": "Content-Type",
+													"value": "application/json"
+												}
+											],
+											"cookie": [],
+											"body": "{\n  \"idFactura\": -75998192,\n  \"idFacturaEmisor\": 60662349,\n  \"idFacturaAdquiriente\": 31031005,\n  \"idFacturaFevRips\": 30120890,\n  \"idContrato\": 78333673,\n  \"fad02IndicadorTipoOperacion\": \"pariatur sit\",\n  \"fad04Profileexecutionid2\": 83311132,\n  \"fad05NumeroFactura\": \"consequat cillum aute Lorem\",\n  \"fad06Cufe\": \"enim qui\",\n  \"fad09FechaEmision\": \"1961-10-28T17:26:41.302Z\",\n  \"fad10HoraEmision\": {\n    \"hour\": -84276487,\n    \"minute\": 73783302,\n    \"second\": -38174404,\n    \"millisecond\": -56564559,\n    \"microsecond\": -96035587,\n    \"nanosecond\": -11527019,\n    \"ticks\": -41818899\n  },\n  \"fad11FechaVencimiento\": \"1981-03-22T10:29:19.922Z\",\n  \"fad12TipoFactura\": \"incididunt Ut consectetur\",\n  \"fad15DivisaFactura\": \"sit in non sed\",\n  \"fad16NumeroElementos\": 24665382,\n  \"fau02TotalValorBruto\": 13232960.472535059,\n  \"fau04TotalValorBaseImponible\": 30978520.325183466,\n  \"fau06TotalValorBrutoAtributos\": 71662588.9253529,\n  \"fau08DescuentoTotal\": 75249949.06211892,\n  \"fau10CargoTotal\": 49540198.41935846,\n  \"fau12AnticipoTotal\": -68860748.21984494,\n  \"fau14ValorFactura\": 55588111.85485992,\n  \"emisor\": {\n    \"faj02TipoPersona\": \"dolore cupidatat irure voluptate aliquip\",\n    \"faj06NombreComercial\": \"aliqua labore dolore commodo irure\",\n    \"faj20RazonSocial\": \"nostrud\",\n    \"faj21NitEmisor\": \"enim nostrud\",\n    \"faj28DireccionFiscal\": {\n      \"faj29CodigoMunicipio\": \"culpa commodo Ut\",\n      \"faj58CodigoPostal\": \"e\",\n      \"faj32CodigoDepartamento\": \"qui amet magna proident\",\n      \"faJ34Direccion\": \"elit adipisicing fugiat aute\",\n      \"faJ36CodigoPais\": \"commodo veniam ut proident\"\n    }\n  },\n  \"adquiriente\": {\n    \"fak02TipoPersona\": \"culpa esse et Duis exercitation\",\n    \"fak06NombreComercial\": \"Lorem dolor volupta\",\n    \"fak20RazonSocial\": \"in sed\",\n    \"fak21NitAdquiriente\": \"commodo\"\n  },\n  \"resolucionSalud\": {\n    \"codigoPrestadorServicioSalud\": \"proident cillum tempor aliquip commodo\",\n    \"modalidadPago\": \"id laboris reprehenderit\",\n    \"coberturaPlanBeneficios\": \"eiusmod proident\",\n    \"numeroContrato\": \"cillum exercitation qui ut\",\n    \"numeroPoliza\": \"adipisicing laborum\",\n    \"fechaInicioPeriodoFacturacion\": \"1980-08-09T10:06:36.907Z\",\n    \"fechaFinPeriodoFacturacion\": \"1976-11-15T15:32:42.199Z\"\n  },\n  \"facturaLinea\": [\n    {\n      \"fav04Cantidad\": -69913178,\n      \"fav05IdUnidadMedida\": \"occaecat commodo mollit ipsum laborum\",\n      \"fav06ValorTotalLinea\": -69204601.28687784,\n      \"fav07CodigoMonedaValorTotalLinea\": \"veniam et adipisicing mollit sit\",\n      \"faz02DescripcionArticuloServicio\": \"commodo eiusmod dolor nisi\",\n      \"faz04MarcaArticulo\": \"consectetur et\",\n      \"fbb02ValorArticuloServicio\": -29158394.90153025,\n      \"fbb04Cantidad\": 82906243,\n      \"fbb05UnidadCantidadArticulo\": \"in minim\"\n    },\n    {\n      \"fav04Cantidad\": -70164106,\n      \"fav05IdUnidadMedida\": \"incididunt dolore id dolore\",\n      \"fav06ValorTotalLinea\": -79797502.5181302,\n      \"fav07CodigoMonedaValorTotalLinea\": \"minim\",\n      \"faz02DescripcionArticuloServicio\": \"sint dolore Ut\",\n      \"faz04MarcaArticulo\": \"eu esse voluptate sint\",\n      \"fbb02ValorArticuloServicio\": -19113209.248624846,\n      \"fbb04Cantidad\": -98087020,\n      \"fbb05UnidadCantidadArticulo\": \"pariatur ut ea\"\n    }\n  ]\n}"
+										}
+									]
+								}
+							]
+						},
+						{
+							"name": "Alerta",
+							"item": [
+								{
+									"name": "{IdFactura}",
+									"item": [
+										{
+											"name": "/api/Factura/Alerta/:IdFactura",
+											"request": {
+												"method": "GET",
+												"header": [
+													{
+														"key": "Accept",
+														"value": "text/plain"
+													}
+												],
+												"url": {
+													"raw": "{{baseUrl}}/api/Factura/Alerta/:IdFactura",
+													"host": [
+														"{{baseUrl}}"
+													],
+													"path": [
+														"api",
+														"Factura",
+														"Alerta",
+														":IdFactura"
+													],
+													"variable": [
+														{
+															"key": "IdFactura",
+															"value": "15041647",
+															"description": "(Required) "
+														}
+													]
+												}
+											},
+											"response": [
+												{
+													"name": "Success",
+													"originalRequest": {
+														"method": "GET",
+														"header": [
+															{
+																"key": "Accept",
+																"value": "text/plain"
+															},
+															{
+																"key": "Authorization",
+																"value": "Bearer <token>",
+																"description": "Added as a part of security scheme: bearer"
+															}
+														],
+														"url": {
+															"raw": "{{baseUrl}}/api/Factura/Alerta/:IdFactura",
+															"host": [
+																"{{baseUrl}}"
+															],
+															"path": [
+																"api",
+																"Factura",
+																"Alerta",
+																":IdFactura"
+															],
+															"variable": [
+																{
+																	"key": "IdFactura"
+																}
+															]
+														}
+													},
+													"status": "OK",
+													"code": 200,
+													"_postman_previewlanguage": "json",
+													"header": [
+														{
+															"key": "Content-Type",
+															"value": "application/json"
+														}
+													],
+													"cookie": [],
+													"body": "[\n  {\n    \"idFactura\": -54755565,\n    \"codigo\": \"occaecat laborum aliquip\",\n    \"descripcion\": \"ullamco aliqua\"\n  },\n  {\n    \"idFactura\": -6845348,\n    \"codigo\": \"minim reprehenderit nostrud\",\n    \"descripcion\": \"adipisicing in nulla\"\n  }\n]"
+												}
+											]
+										}
+									]
+								}
+							]
+						},
+						{
+							"name": "/api/Factura",
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "text/plain"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/api/Factura?idFactura=39307634&numeroFactura=veniam in magna&nitEmisor=veniam in magna&nitAdquiriente=veniam in magna&fechaEmisionInicio=2021-12-22T02:02:02.545Z&fechaEmisionFinal=2021-12-22T02:02:02.545Z&numeroPagina=15041647&registrosPorPagina=15041647",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"api",
+										"Factura"
+									],
+									"query": [
+										{
+											"key": "idFactura",
+											"value": "39307634"
+										},
+										{
+											"key": "numeroFactura",
+											"value": "veniam in magna"
+										},
+										{
+											"key": "nitEmisor",
+											"value": "veniam in magna"
+										},
+										{
+											"key": "nitAdquiriente",
+											"value": "veniam in magna"
+										},
+										{
+											"key": "fechaEmisionInicio",
+											"value": "2021-12-22T02:02:02.545Z"
+										},
+										{
+											"key": "fechaEmisionFinal",
+											"value": "2021-12-22T02:02:02.545Z"
+										},
+										{
+											"key": "numeroPagina",
+											"value": "15041647"
+										},
+										{
+											"key": "registrosPorPagina",
+											"value": "15041647"
+										}
+									]
+								}
+							},
+							"response": [
+								{
+									"name": "Success",
+									"originalRequest": {
+										"method": "GET",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "text/plain"
+											},
+											{
+												"key": "Authorization",
+												"value": "Bearer <token>",
+												"description": "Added as a part of security scheme: bearer"
+											}
+										],
+										"url": {
+											"raw": "{{baseUrl}}/api/Factura?idFactura=39307634&numeroFactura=veniam in magna&nitEmisor=veniam in magna&nitAdquiriente=veniam in magna&fechaEmisionInicio=2021-12-22T02:02:02.545Z&fechaEmisionFinal=2021-12-22T02:02:02.545Z&numeroPagina=15041647&registrosPorPagina=15041647",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"api",
+												"Factura"
+											],
+											"query": [
+												{
+													"key": "idFactura",
+													"value": "39307634"
+												},
+												{
+													"key": "numeroFactura",
+													"value": "veniam in magna"
+												},
+												{
+													"key": "nitEmisor",
+													"value": "veniam in magna"
+												},
+												{
+													"key": "nitAdquiriente",
+													"value": "veniam in magna"
+												},
+												{
+													"key": "fechaEmisionInicio",
+													"value": "2021-12-22T02:02:02.545Z"
+												},
+												{
+													"key": "fechaEmisionFinal",
+													"value": "2021-12-22T02:02:02.545Z"
+												},
+												{
+													"key": "numeroPagina",
+													"value": "15041647"
+												},
+												{
+													"key": "registrosPorPagina",
+													"value": "15041647"
+												}
+											]
+										}
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										}
+									],
+									"cookie": [],
+									"body": "{\n  \"paginaActual\": -49353566,\n  \"registrosPorPagina\": -64660959,\n  \"totalRegistros\": -62414451,\n  \"totalPaginas\": -14043288,\n  \"resultado\": [\n    {\n      \"idFactura\": 36206167,\n      \"idFacturaEmisor\": 55813487,\n      \"idFacturaAdquiriente\": -38527961,\n      \"indicadorTipoOperacion\": \"velit quis\",\n      \"profileexecutionid2\": 43227884,\n      \"numeroFactura\": \"eiusmod mollit\",\n      \"cufe\": \"exercitation Ut voluptate m\",\n      \"fechaEmision\": \"1985-07-01T03:40:35.275Z\",\n      \"horaEmision\": {\n        \"hour\": -73404708,\n        \"minute\": 77025890,\n        \"second\": 74321220,\n        \"millisecond\": 82950159,\n        \"microsecond\": -16584260,\n        \"nanosecond\": 47215032,\n        \"ticks\": 857492\n      },\n      \"fechaVencimiento\": \"1954-12-02T07:19:37.779Z\",\n      \"tipoFactura\": \"fugiat p\",\n      \"divisaFactura\": \"laboris\",\n      \"numeroElementos\": -20285571,\n      \"totalValorBruto\": -17045112.06983152,\n      \"totalValorBaseImponible\": 7182637.9479011,\n      \"totalValorBrutoAtributos\": 62996185.49016312,\n      \"descuentoTotal\": 33183683.02101828,\n      \"cargoTotal\": -5521884.466891661,\n      \"anticipoTotal\": -98953592.17416622,\n      \"valorFactura\": 96098053.83387959,\n      \"emisor\": {\n        \"tipoPersona\": \"do\",\n        \"nombreComercial\": \"aliquip dolore in eu\",\n        \"razonSocial\": \"labore sit\",\n        \"nitEmisor\": \"\"\n      },\n      \"adquiriente\": {\n        \"tipoPersona\": \"Ut commodo deserunt\",\n        \"nombreComercial\": \"velit consectetur mollit consequat ut\",\n        \"razonSocial\": \"velit dolore commodo\",\n        \"nitAdquiriente\": \"Ut nisi veniam\"\n      }\n    },\n    {\n      \"idFactura\": 43029970,\n      \"idFacturaEmisor\": -94219192,\n      \"idFacturaAdquiriente\": 51036243,\n      \"indicadorTipoOperacion\": \"aliqua commodo veniam\",\n      \"profileexecutionid2\": -40569071,\n      \"numeroFactura\": \"dolore sunt\",\n      \"cufe\": \"velit cupidatat\",\n      \"fechaEmision\": \"1963-01-04T20:01:34.965Z\",\n      \"horaEmision\": {\n        \"hour\": 3433896,\n        \"minute\": -42692668,\n        \"second\": 81087407,\n        \"millisecond\": 5973089,\n        \"microsecond\": 22641290,\n        \"nanosecond\": -30899644,\n        \"ticks\": -68347350\n      },\n      \"fechaVencimiento\": \"1975-12-29T10:25:11.224Z\",\n      \"tipoFactura\": \"aliqua\",\n      \"divisaFactura\": \"irure\",\n      \"numeroElementos\": -21294182,\n      \"totalValorBruto\": -18626787.534250647,\n      \"totalValorBaseImponible\": 98416826.68007356,\n      \"totalValorBrutoAtributos\": 84588289.91207618,\n      \"descuentoTotal\": 83850688.15476918,\n      \"cargoTotal\": -3372651.204649195,\n      \"anticipoTotal\": 26760212.590898246,\n      \"valorFactura\": 44362518.93849969,\n      \"emisor\": {\n        \"tipoPersona\": \"Lorem \",\n        \"nombreComercial\": \"ea pariatur exercitation magna\",\n        \"razonSocial\": \"cillum ipsum nulla laborum\",\n        \"nitEmisor\": \"exercitation adipisicing fugiat ea\"\n      },\n      \"adquiriente\": {\n        \"tipoPersona\": \"in labore dolore\",\n        \"nombreComercial\": \"non labore\",\n        \"razonSocial\": \"voluptate cillum sed\",\n        \"nitAdquiriente\": \"magna Lorem ipsum\"\n      }\n    }\n  ]\n}"
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "FacturaRadicado",
+					"item": [
+						{
+							"name": "{IdFacturaRadicado}",
+							"item": [
+								{
+									"name": "/api/FacturaRadicado/:IdFacturaRadicado",
+									"request": {
+										"method": "GET",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "text/plain"
+											}
+										],
+										"url": {
+											"raw": "{{baseUrl}}/api/FacturaRadicado/:IdFacturaRadicado",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"api",
+												"FacturaRadicado",
+												":IdFacturaRadicado"
+											],
+											"variable": [
+												{
+													"key": "IdFacturaRadicado",
+													"value": "39307634",
+													"description": "(Required) "
+												}
+											]
+										}
+									},
+									"response": [
+										{
+											"name": "Success",
+											"originalRequest": {
+												"method": "GET",
+												"header": [
+													{
+														"key": "Accept",
+														"value": "text/plain"
+													},
+													{
+														"key": "Authorization",
+														"value": "Bearer <token>",
+														"description": "Added as a part of security scheme: bearer"
+													}
+												],
+												"url": {
+													"raw": "{{baseUrl}}/api/FacturaRadicado/:IdFacturaRadicado",
+													"host": [
+														"{{baseUrl}}"
+													],
+													"path": [
+														"api",
+														"FacturaRadicado",
+														":IdFacturaRadicado"
+													],
+													"variable": [
+														{
+															"key": "IdFacturaRadicado"
+														}
+													]
+												}
+											},
+											"status": "OK",
+											"code": 200,
+											"_postman_previewlanguage": "json",
+											"header": [
+												{
+													"key": "Content-Type",
+													"value": "application/json"
+												}
+											],
+											"cookie": [],
+											"body": "{\n  \"idFactura\": -2154941,\n  \"radicado\": \"magna\",\n  \"fechaRadicado\": \"1961-12-08T13:56:21.722Z\",\n  \"usuarioRegistro\": \"i\",\n  \"fechaRegistro\": \"1984-10-17T11:46:53.552Z\"\n}"
+										}
+									]
+								}
+							]
+						},
+						{
+							"name": "ByIdFactura",
+							"item": [
+								{
+									"name": "{IdFactura}",
+									"item": [
+										{
+											"name": "/api/FacturaRadicado/ByIdFactura/:IdFactura",
+											"request": {
+												"method": "GET",
+												"header": [
+													{
+														"key": "Accept",
+														"value": "text/plain"
+													}
+												],
+												"url": {
+													"raw": "{{baseUrl}}/api/FacturaRadicado/ByIdFactura/:IdFactura",
+													"host": [
+														"{{baseUrl}}"
+													],
+													"path": [
+														"api",
+														"FacturaRadicado",
+														"ByIdFactura",
+														":IdFactura"
+													],
+													"variable": [
+														{
+															"key": "IdFactura",
+															"value": "39307634",
+															"description": "(Required) "
+														}
+													]
+												}
+											},
+											"response": [
+												{
+													"name": "Success",
+													"originalRequest": {
+														"method": "GET",
+														"header": [
+															{
+																"key": "Accept",
+																"value": "text/plain"
+															},
+															{
+																"key": "Authorization",
+																"value": "Bearer <token>",
+																"description": "Added as a part of security scheme: bearer"
+															}
+														],
+														"url": {
+															"raw": "{{baseUrl}}/api/FacturaRadicado/ByIdFactura/:IdFactura",
+															"host": [
+																"{{baseUrl}}"
+															],
+															"path": [
+																"api",
+																"FacturaRadicado",
+																"ByIdFactura",
+																":IdFactura"
+															],
+															"variable": [
+																{
+																	"key": "IdFactura"
+																}
+															]
+														}
+													},
+													"status": "OK",
+													"code": 200,
+													"_postman_previewlanguage": "json",
+													"header": [
+														{
+															"key": "Content-Type",
+															"value": "application/json"
+														}
+													],
+													"cookie": [],
+													"body": "{\n  \"idFactura\": -2154941,\n  \"radicado\": \"magna\",\n  \"fechaRadicado\": \"1961-12-08T13:56:21.722Z\",\n  \"usuarioRegistro\": \"i\",\n  \"fechaRegistro\": \"1984-10-17T11:46:53.552Z\"\n}"
+												}
+											]
+										}
+									]
+								}
+							]
+						},
+						{
+							"name": "Masivo",
+							"item": [
+								{
+									"name": "/api/FacturaRadicado/Masivo",
+									"request": {
+										"method": "POST",
+										"header": [
+											{
+												"key": "Content-Type",
+												"value": "application/json"
+											},
+											{
+												"key": "Accept",
+												"value": "text/plain"
+											}
+										],
+										"body": {
+											"mode": "raw",
+											"raw": "{\n  \"listaRadicado\": [\n    {\n      \"radicado\": \"sed consectetur aliquip\",\n      \"fechaRadicado\": \"1952-08-04T22:49:06.792Z\",\n      \"numeroFactura\": \"officia ullamco\",\n      \"nitAdquiriente\": \"aute\",\n      \"nitEmisor\": \"deserunt magna velit nisi pariatur\"\n    },\n    {\n      \"radicado\": \"tempo\",\n      \"fechaRadicado\": \"1962-05-03T22:00:57.319Z\",\n      \"numeroFactura\": \"sint dolor magna\",\n      \"nitAdquiriente\": \"sint amet ea non\",\n      \"nitEmisor\": \"anim labore eu deserunt\"\n    }\n  ]\n}",
+											"options": {
+												"raw": {
+													"headerFamily": "json",
+													"language": "json"
+												}
+											}
+										},
+										"url": {
+											"raw": "{{baseUrl}}/api/FacturaRadicado/Masivo",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"api",
+												"FacturaRadicado",
+												"Masivo"
+											]
+										}
+									},
+									"response": [
+										{
+											"name": "Success",
+											"originalRequest": {
+												"method": "POST",
+												"header": [
+													{
+														"key": "Content-Type",
+														"value": "application/json"
+													},
+													{
+														"key": "Accept",
+														"value": "text/plain"
+													},
+													{
+														"key": "Authorization",
+														"value": "Bearer <token>",
+														"description": "Added as a part of security scheme: bearer"
+													}
+												],
+												"body": {
+													"mode": "raw",
+													"raw": "{\n  \"listaRadicado\": [\n    {\n      \"radicado\": \"sed consectetur aliquip\",\n      \"fechaRadicado\": \"1952-08-04T22:49:06.792Z\",\n      \"numeroFactura\": \"officia ullamco\",\n      \"nitAdquiriente\": \"aute\",\n      \"nitEmisor\": \"deserunt magna velit nisi pariatur\"\n    },\n    {\n      \"radicado\": \"tempo\",\n      \"fechaRadicado\": \"1962-05-03T22:00:57.319Z\",\n      \"numeroFactura\": \"sint dolor magna\",\n      \"nitAdquiriente\": \"sint amet ea non\",\n      \"nitEmisor\": \"anim labore eu deserunt\"\n    }\n  ]\n}",
+													"options": {
+														"raw": {
+															"headerFamily": "json",
+															"language": "json"
+														}
+													}
+												},
+												"url": {
+													"raw": "{{baseUrl}}/api/FacturaRadicado/Masivo",
+													"host": [
+														"{{baseUrl}}"
+													],
+													"path": [
+														"api",
+														"FacturaRadicado",
+														"Masivo"
+													]
+												}
+											},
+											"status": "OK",
+											"code": 200,
+											"_postman_previewlanguage": "json",
+											"header": [
+												{
+													"key": "Content-Type",
+													"value": "application/json"
+												}
+											],
+											"cookie": [],
+											"body": "{\n  \"idFacturaRadicado\": -77506990,\n  \"idFactura\": 59002865,\n  \"radicado\": \"ex \",\n  \"fechaRadicado\": \"1964-12-07T09:10:52.301Z\"\n}"
+										}
+									]
+								}
+							]
+						},
+						{
+							"name": "/api/FacturaRadicado",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json"
+									},
+									{
+										"key": "Accept",
+										"value": "text/plain"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"idFactura\": 72162705,\n  \"radicado\": \"sed occaecat esse fugiat tempor\",\n  \"fechaRadicado\": \"1986-02-27T19:54:46.712Z\"\n}",
+									"options": {
+										"raw": {
+											"headerFamily": "json",
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/api/FacturaRadicado",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"api",
+										"FacturaRadicado"
+									]
+								}
+							},
+							"response": [
+								{
+									"name": "Success",
+									"originalRequest": {
+										"method": "POST",
+										"header": [
+											{
+												"key": "Content-Type",
+												"value": "application/json"
+											},
+											{
+												"key": "Accept",
+												"value": "text/plain"
+											},
+											{
+												"key": "Authorization",
+												"value": "Bearer <token>",
+												"description": "Added as a part of security scheme: bearer"
+											}
+										],
+										"body": {
+											"mode": "raw",
+											"raw": "{\n  \"idFactura\": 72162705,\n  \"radicado\": \"sed occaecat esse fugiat tempor\",\n  \"fechaRadicado\": \"1986-02-27T19:54:46.712Z\"\n}",
+											"options": {
+												"raw": {
+													"headerFamily": "json",
+													"language": "json"
+												}
+											}
+										},
+										"url": {
+											"raw": "{{baseUrl}}/api/FacturaRadicado",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"api",
+												"FacturaRadicado"
+											]
+										}
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										}
+									],
+									"cookie": [],
+									"body": "{\n  \"radicado\": \"aliqua dolore veniam deserunt do\",\n  \"fechaRadicado\": \"1952-11-24T03:51:03.239Z\",\n  \"idFactura\": 64686539,\n  \"numeroFactura\": \"qui ex reprehenderit\",\n  \"nitAdquiriente\": \"labore ad Duis Excepteur\",\n  \"nitEmisor\": \"sunt veniam paria\"\n}"
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "RipsTransaccion",
+					"item": [
+						{
+							"name": "/api/RipsTransaccion",
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "text/plain"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/api/RipsTransaccion?idFactura=39307634&numeroDocumentoIdObligado=83948068.97907045&numeroFactura=veniam in magna&numeroPagina=15041647&registrosPorPagina=15041647",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"api",
+										"RipsTransaccion"
+									],
+									"query": [
+										{
+											"key": "idFactura",
+											"value": "39307634"
+										},
+										{
+											"key": "numeroDocumentoIdObligado",
+											"value": "83948068.97907045"
+										},
+										{
+											"key": "numeroFactura",
+											"value": "veniam in magna"
+										},
+										{
+											"key": "numeroPagina",
+											"value": "15041647"
+										},
+										{
+											"key": "registrosPorPagina",
+											"value": "15041647"
+										}
+									]
+								}
+							},
+							"response": [
+								{
+									"name": "Success",
+									"originalRequest": {
+										"method": "GET",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "text/plain"
+											},
+											{
+												"key": "Authorization",
+												"value": "Bearer <token>",
+												"description": "Added as a part of security scheme: bearer"
+											}
+										],
+										"url": {
+											"raw": "{{baseUrl}}/api/RipsTransaccion?idFactura=39307634&numeroDocumentoIdObligado=83948068.97907045&numeroFactura=veniam in magna&numeroPagina=15041647&registrosPorPagina=15041647",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"api",
+												"RipsTransaccion"
+											],
+											"query": [
+												{
+													"key": "idFactura",
+													"value": "39307634"
+												},
+												{
+													"key": "numeroDocumentoIdObligado",
+													"value": "83948068.97907045"
+												},
+												{
+													"key": "numeroFactura",
+													"value": "veniam in magna"
+												},
+												{
+													"key": "numeroPagina",
+													"value": "15041647"
+												},
+												{
+													"key": "registrosPorPagina",
+													"value": "15041647"
+												}
+											]
+										}
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										}
+									],
+									"cookie": [],
+									"body": "{\n  \"paginaActual\": 97755873,\n  \"registrosPorPagina\": -14166670,\n  \"totalRegistros\": -44062201,\n  \"totalPaginas\": 81527811,\n  \"resultado\": [\n    {\n      \"idTransaccion\": 98905665,\n      \"idFactura\": 67064110,\n      \"t01NumeroDocumentoIdObligado\": -14439586.789446145,\n      \"t02NumeroFactura\": \"incididunt mollit\",\n      \"t03TipoNota\": \"aliquip est amet id\",\n      \"t04NumeroNota\": \"mollit anim do proident\",\n      \"fechaRegistro\": \"1987-08-09T04:49:42.466Z\"\n    },\n    {\n      \"idTransaccion\": -65179601,\n      \"idFactura\": -51856735,\n      \"t01NumeroDocumentoIdObligado\": 3817317.7817121446,\n      \"t02NumeroFactura\": \"ad pariatur\",\n      \"t03TipoNota\": \"ad enim quis dolo\",\n      \"t04NumeroNota\": \"Ut magna\",\n      \"fechaRegistro\": \"1954-10-17T00:44:57.631Z\"\n    }\n  ]\n}"
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "RipsUsuarios",
+					"item": [
+						{
+							"name": "{IdUsuario}",
+							"item": [
+								{
+									"name": "/api/RipsUsuarios/:IdUsuario",
+									"request": {
+										"method": "GET",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "text/plain"
+											}
+										],
+										"url": {
+											"raw": "{{baseUrl}}/api/RipsUsuarios/:IdUsuario",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"api",
+												"RipsUsuarios",
+												":IdUsuario"
+											],
+											"variable": [
+												{
+													"key": "IdUsuario",
+													"value": "39307634",
+													"description": "(Required) "
+												}
+											]
+										}
+									},
+									"response": [
+										{
+											"name": "Success",
+											"originalRequest": {
+												"method": "GET",
+												"header": [
+													{
+														"key": "Accept",
+														"value": "text/plain"
+													},
+													{
+														"key": "Authorization",
+														"value": "Bearer <token>",
+														"description": "Added as a part of security scheme: bearer"
+													}
+												],
+												"url": {
+													"raw": "{{baseUrl}}/api/RipsUsuarios/:IdUsuario",
+													"host": [
+														"{{baseUrl}}"
+													],
+													"path": [
+														"api",
+														"RipsUsuarios",
+														":IdUsuario"
+													],
+													"variable": [
+														{
+															"key": "IdUsuario"
+														}
+													]
+												}
+											},
+											"status": "OK",
+											"code": 200,
+											"_postman_previewlanguage": "json",
+											"header": [
+												{
+													"key": "Content-Type",
+													"value": "application/json"
+												}
+											],
+											"cookie": [],
+											"body": "{\n  \"idUsuario\": -75997100,\n  \"idTransaccion\": -16003932,\n  \"u01TipoDocumentoIdentificacion\": \"commodo pariatur\",\n  \"u02NumeroDocumentoIdentificacion\": \"labore mollit commodo deserunt Excepteur\",\n  \"u03TipoUsuario\": \"dolore amet in\",\n  \"u04FechaNacimiento\": \"1983-08-05T03:35:33.537Z\",\n  \"u05CodigoSexo\": \"culpa sed\",\n  \"u06CodigoPaisResidencia\": 64882110,\n  \"u07CodigoMunicipioResidencia\": \"proident Lorem\",\n  \"u08CodigoZonaTerritorialResidencia\": \"sed\",\n  \"u09Incapacidad\": \"tempor nisi sunt ea laborum\",\n  \"u10Consecutivo\": 83121272,\n  \"ripsConsulta\": [\n    {\n      \"idConsulta\": 3925155,\n      \"idUsuario\": -6138090,\n      \"c01CodigoPrestador\": \"commodo dolore ea\",\n      \"c02FechaInicioAtencion\": \"1962-05-15T04:35:09.437Z\",\n      \"c03NumeroAutorizacion\": \"dolore\",\n      \"c04CodigoConsulta\": \"in fugiat non eiusmod\",\n      \"c05ModalidadGrupoServicioTecSalud\": \"ea voluptate\",\n      \"c06GrupoServicios\": \"officia tempor\",\n      \"c07CodigoServicio\": 59614739,\n      \"c08FinalidadTecnologiaSalud\": \"sunt cupidatat minim dolore ulla\",\n      \"c09CausaMotivoAtencion\": \"amet dolore\",\n      \"c10CodigoDxPrincipal\": \"in consequat occaecat\",\n      \"c11CodigoDxRelacionado1\": \"culpa mollit sint\",\n      \"c12CodigoDxRelacionado2\": \"\",\n      \"c13CodigoDxRelacionado3\": \"deserunt magna\",\n      \"c14TipoDiagnosticoPrincipal\": \"velit anim\",\n      \"c15TipoDocumentoIdentificacion\": \"nisi consequat commodo\",\n      \"c16NumeroDocumentoIdentificacion\": \"nulla\",\n      \"c17ValorServicio\": -78263748.44499663,\n      \"c18TipoPagoCompartido\": -9111981,\n      \"c19ValorPagoCompartido\": -59902072.44983252,\n      \"c20NumeroFacturaPagoCompartido\": \"ullamco veniam nostrud in\",\n      \"c21Consecutivo\": \"fugiat nisi\"\n    },\n    {\n      \"idConsulta\": -26358100,\n      \"idUsuario\": -39756146,\n      \"c01CodigoPrestador\": \"proident mollit aliquip\",\n      \"c02FechaInicioAtencion\": \"1998-03-27T19:28:16.971Z\",\n      \"c03NumeroAutorizacion\": \"et tempor Duis incididunt dolor\",\n      \"c04CodigoConsulta\": \"deserunt dolore commodo consequat\",\n      \"c05ModalidadGrupoServicioTecSalud\": \"labore in\",\n      \"c06GrupoServicios\": \"magna voluptate ad\",\n      \"c07CodigoServicio\": -69994328,\n      \"c08FinalidadTecnologiaSalud\": \"exercitation mollit Lorem\",\n      \"c09CausaMotivoAtencion\": \"dolor aliqua\",\n      \"c10CodigoDxPrincipal\": \"minim deserunt\",\n      \"c11CodigoDxRelacionado1\": \"minim magna consequat\",\n      \"c12CodigoDxRelacionado2\": \"qui et ut\",\n      \"c13CodigoDxRelacionado3\": \"laborum irure Lorem\",\n      \"c14TipoDiagnosticoPrincipal\": \"fugia\",\n      \"c15TipoDocumentoIdentificacion\": \"fugiat laborum occaecat\",\n      \"c16NumeroDocumentoIdentificacion\": \"amet dolore\",\n      \"c17ValorServicio\": -77231302.41474831,\n      \"c18TipoPagoCompartido\": 65507411,\n      \"c19ValorPagoCompartido\": 55152629.33535817,\n      \"c20NumeroFacturaPagoCompartido\": \"Lorem eiusmod do laborum\",\n      \"c21Consecutivo\": \"esse m\"\n    }\n  ],\n  \"ripsHospitalizacion\": [\n    {\n      \"idHospitalizacion\": -81872535,\n      \"idUsuario\": -57561545,\n      \"h01CodigoPrestador\": \"cillum magna incididunt sed ea\",\n      \"h02ViaIngresoServicioSalud\": \"ipsum veniam cupidatat\",\n      \"h03FechaInicioAtencion\": \"2020-12-16T07:47:28.599Z\",\n      \"h04NumeroAutorizacion\": \"ex dolor proident voluptate ipsum\",\n      \"h05CausaMotivoAtencion\": \"nulla ut magna aute\",\n      \"h06CodigoDxPrincipal\": \"consectetur enim\",\n      \"h07CodigoDxPrincipalEgreso\": \"veniam qui adipisicing\",\n      \"h08CodigoDxRelacionadoEgreso1\": \"labore in aliquip voluptate\",\n      \"h09CodigoDxRelacionadoEgreso2\": \"eu elit deserunt laborum aute\",\n      \"h10CodigoDxRelacionadoEgreso3\": \"nul\",\n      \"h11CodigoComplicacion\": \"quis ut laboris\",\n      \"h12CondicionDestinoUsuarioEgreso\": \"id cillum\",\n      \"h13CodigoDxCausaMuerte\": \"enim ipsum deserunt do\",\n      \"h14FechaEgreso\": \"2025-01-29T14:55:28.586Z\",\n      \"h15Consecutivo\": 57135917\n    },\n    {\n      \"idHospitalizacion\": 41471213,\n      \"idUsuario\": -79854767,\n      \"h01CodigoPrestador\": \"sit fugiat\",\n      \"h02ViaIngresoServicioSalud\": \"ullamco cupidatat do\",\n      \"h03FechaInicioAtencion\": \"2011-01-17T20:46:11.012Z\",\n      \"h04NumeroAutorizacion\": \"cupidatat fugiat in labore\",\n      \"h05CausaMotivoAtencion\": \"aute elit \",\n      \"h06CodigoDxPrincipal\": \"nostrud labore mollit laborum laboris\",\n      \"h07CodigoDxPrincipalEgreso\": \"eiusmod voluptate non et irure\",\n      \"h08CodigoDxRelacionadoEgreso1\": \"sed ad fugiat in labore\",\n      \"h09CodigoDxRelacionadoEgreso2\": \"Excepteur\",\n      \"h10CodigoDxRelacionadoEgreso3\": \"adipisicing minim occaecat\",\n      \"h11CodigoComplicacion\": \"quis et occaecat eu irure\",\n      \"h12CondicionDestinoUsuarioEgreso\": \"ullamco dolor exe\",\n      \"h13CodigoDxCausaMuerte\": \"officia\",\n      \"h14FechaEgreso\": \"2023-05-18T13:56:50.545Z\",\n      \"h15Consecutivo\": -42199420\n    }\n  ],\n  \"ripsMedicamento\": [\n    {\n      \"idMedicamento\": -72541325,\n      \"idUsuario\": -86050820,\n      \"m01CodigoPrestador\": \"mollit dolore do\",\n      \"m02NumeroAutorizacion\": \"adipisicing i\",\n      \"m03IdMipres\": \"do reprehenderit nostrud esse\",\n      \"m04FechaDispensacionAdministracion\": \"1953-08-26T00:10:57.690Z\",\n      \"m05CodigoDxPrincipal\": \"ea laborum\",\n      \"m06CodigoDxRelacionado\": \"cillum dolore\",\n      \"m07TipoMedicamento\": \"est et eiusmod anim labore\",\n      \"m08CodigoTecnologiaSalud\": \"laborum et quis\",\n      \"m09NombreTecnologiaSalud\": \"aliquip id incididunt\",\n      \"m10ConcentracionMedicamento\": -21731492,\n      \"m11UnidadMedida\": -57622982,\n      \"m12FormaFarmaceutica\": \"nisi consectetur dolor ex\",\n      \"m13UnidadMinimaDispensa\": -35045624,\n      \"m14CantidadMedicamento\": -81460071.48786616,\n      \"m15DiasTratamiento\": 17714487,\n      \"m16TipoDocumentoIdentificacion\": \"dolore adipisicing esse do\",\n      \"m17NumeroDocumentoIdentificacion\": \"id fugiat sed\",\n      \"m18ValorUnitarioMedicamento\": -87295322.74341358,\n      \"m19ValorTotalMedicamento\": 96057729.11423433,\n      \"m20TipoPagoCompartido\": 7472185,\n      \"m21ValorPagoCompartido\": -9443644.250193015,\n      \"m22NumeroFacturaPagoCompartido\": \"irure sunt veniam\",\n      \"m23Consecutivo\": -23878420\n    },\n    {\n      \"idMedicamento\": 1596647,\n      \"idUsuario\": -93713948,\n      \"m01CodigoPrestador\": \"officia cillum tempor voluptate\",\n      \"m02NumeroAutorizacion\": \"nostrud ullamco\",\n      \"m03IdMipres\": \"nisi consectetur laboris\",\n      \"m04FechaDispensacionAdministracion\": \"1964-02-11T02:46:52.362Z\",\n      \"m05CodigoDxPrincipal\": \"dolor consequat sit commodo\",\n      \"m06CodigoDxRelacionado\": \"mi\",\n      \"m07TipoMedicamento\": \"incididunt occaecat\",\n      \"m08CodigoTecnologiaSalud\": \"non est labore qui cupidatat\",\n      \"m09NombreTecnologiaSalud\": \"aute dolor\",\n      \"m10ConcentracionMedicamento\": -77288328,\n      \"m11UnidadMedida\": 94024166,\n      \"m12FormaFarmaceutica\": \"qui\",\n      \"m13UnidadMinimaDispensa\": -24480490,\n      \"m14CantidadMedicamento\": -27851698.81423007,\n      \"m15DiasTratamiento\": -51215203,\n      \"m16TipoDocumentoIdentificacion\": \"elit ex eiusmod\",\n      \"m17NumeroDocumentoIdentificacion\": \"aliqua qui\",\n      \"m18ValorUnitarioMedicamento\": 34749187.18391207,\n      \"m19ValorTotalMedicamento\": -67182586.61055017,\n      \"m20TipoPagoCompartido\": 43234253,\n      \"m21ValorPagoCompartido\": 26111641.28168504,\n      \"m22NumeroFacturaPagoCompartido\": \"in anim elit commodo cillum\",\n      \"m23Consecutivo\": 82787651\n    }\n  ],\n  \"ripsOtroServicio\": [\n    {\n      \"idOtroServicio\": 21847175,\n      \"idUsuario\": -4325362,\n      \"s01CodigoPrestador\": \"minim Ut culpa\",\n      \"s02NumeroAutorizacion\": \"mollit nulla in Duis\",\n      \"s03IdMipres\": -41084251.33004623,\n      \"s04FechaSuministroTecnologia\": \"1979-06-03T17:49:57.722Z\",\n      \"s05TipoOtroServicio\": \"occaecat\",\n      \"s06CodigoTecnologiaSalud\": \"non Lorem laboris\",\n      \"s07NombreTecnologiaSalud\": \"commodo reprehenderit dolore enim\",\n      \"s08Cantidad\": -28784669.78281784,\n      \"s09TipoDocumentoIdentificacion\": \"ut in est\",\n      \"s10NumeroDocumentoIdentificacion\": \"non id adipisicing consectetur\",\n      \"s11ValorUnitario\": 38758079.498692155,\n      \"s12ValorTotal\": -75284299.56914975,\n      \"s13TipoPagoCompartido\": -1079535,\n      \"s14ValorPagoCompartido\": 23328160.406317353,\n      \"s15NumeroFacturaPagoCompartido\": \"tempor cupidatat anim exercitation Duis\",\n      \"s16Consecutivo\": 48652794\n    },\n    {\n      \"idOtroServicio\": -34712560,\n      \"idUsuario\": 4373372,\n      \"s01CodigoPrestador\": \"aliqua ut ad laboru\",\n      \"s02NumeroAutorizacion\": \"exercitation pariatur cillum\",\n      \"s03IdMipres\": -15554027.498539254,\n      \"s04FechaSuministroTecnologia\": \"1981-05-03T04:51:08.429Z\",\n      \"s05TipoOtroServicio\": \"dolor labore\",\n      \"s06CodigoTecnologiaSalud\": \"nulla adipisicing\",\n      \"s07NombreTecnologiaSalud\": \"ullamco esse\",\n      \"s08Cantidad\": 10716031.452647597,\n      \"s09TipoDocumentoIdentificacion\": \"ea est\",\n      \"s10NumeroDocumentoIdentificacion\": \"dolor in dolore Ut\",\n      \"s11ValorUnitario\": 78484065.40452924,\n      \"s12ValorTotal\": 83921541.4469788,\n      \"s13TipoPagoCompartido\": -43925217,\n      \"s14ValorPagoCompartido\": 92902214.40846476,\n      \"s15NumeroFacturaPagoCompartido\": \"cillum laborum\",\n      \"s16Consecutivo\": -12818611\n    }\n  ],\n  \"ripsProcedimiento\": [\n    {\n      \"idProcedimiento\": -80435366,\n      \"idUsuario\": -65260300,\n      \"p01CodigoPrestador\": \"adipisicing aliqua ullamco\",\n      \"p02FechaInicioAtencion\": \"1984-05-25T21:09:25.157Z\",\n      \"p03IdMipres\": \"eiusmod nulla\",\n      \"p04NumeroAutorizacion\": \"consequat ut voluptate Excepteur elit\",\n      \"p05CodigoProcedimiento\": \"qui magna eu\",\n      \"p06ViaIngresoServicioSalud\": \"eu laboris occae\",\n      \"p07ModalidadGrupoServiciosTecSal\": \"labore sint fugiat tempor\",\n      \"p08GrupoServicios\": \"aliquip dolore\",\n      \"p09CodigoServicio\": -72198866.99614367,\n      \"p10FinalidadTecnologiaSalud\": \"do ad nostrud eiusmod anim\",\n      \"p11TipoDocumentoIdentificacion\": \"in voluptate fugiat incididunt\",\n      \"p12NumeroDocumentoIdentificacion\": \"sunt ut\",\n      \"p13CodigoDxPrincipal\": \"voluptate nulla ea minim\",\n      \"p14CodigoDxRelacionado\": \"in incididunt veniam ipsum\",\n      \"p15CodigoComplicacion\": \"tempor ut cupidatat\",\n      \"p16ValorProcedimiento\": 63558488.411129355,\n      \"p17TipoPagoCompartido\": 95320039,\n      \"p18ValorPagoCompartido\": -29029405.059640422,\n      \"p19NumeroFacturaPagoCompartido\": \"elit in sit ullamco\",\n      \"p20Consecutivo\": -14268785\n    },\n    {\n      \"idProcedimiento\": -33266138,\n      \"idUsuario\": 82463306,\n      \"p01CodigoPrestador\": \"labo\",\n      \"p02FechaInicioAtencion\": \"1987-10-30T17:42:35.771Z\",\n      \"p03IdMipres\": \"in aliquip\",\n      \"p04NumeroAutorizacion\": \"qui dolor cupidatat nulla\",\n      \"p05CodigoProcedimiento\": \"nisi adipisicing exercitation ut\",\n      \"p06ViaIngresoServicioSalud\": \"reprehenderit sint\",\n      \"p07ModalidadGrupoServiciosTecSal\": \"voluptate ea aute\",\n      \"p08GrupoServicios\": \"Duis minim in Excepteur\",\n      \"p09CodigoServicio\": -92895596.85370019,\n      \"p10FinalidadTecnologiaSalud\": \"ut enim anim id aliquip\",\n      \"p11TipoDocumentoIdentificacion\": \"pariatur minim ex aliqua ullamco\",\n      \"p12NumeroDocumentoIdentificacion\": \"magna do minim dolor\",\n      \"p13CodigoDxPrincipal\": \"est laborum sit\",\n      \"p14CodigoDxRelacionado\": \"ipsum dolor\",\n      \"p15CodigoComplicacion\": \"mollit pariatur\",\n      \"p16ValorProcedimiento\": 71766462.38688883,\n      \"p17TipoPagoCompartido\": 44061735,\n      \"p18ValorPagoCompartido\": -23589652.821287513,\n      \"p19NumeroFacturaPagoCompartido\": \"officia occaecat Duis eu\",\n      \"p20Consecutivo\": 33069357\n    }\n  ],\n  \"ripsRecienNacido\": [\n    {\n      \"idRecienNacido\": 77942270,\n      \"idUsuario\": -94003904,\n      \"n01CodigoPrestador\": \"Duis veniam dolor\",\n      \"n02TipoDocumentoIdentificacion\": \"incididunt fugiat dolor eiusmod\",\n      \"n03NumeroDocumentoIdentificacion\": \"amet non\",\n      \"n04FechaNacimiento\": \"1993-06-12T03:14:11.753Z\",\n      \"n05EdadGestacional\": -83885526,\n      \"n06NumeroConsultasCuidadoPrenatal\": 12732326,\n      \"n07CodigoSexoBiologico\": \"velit do irure\",\n      \"n08Peso\": 89237251,\n      \"n09CodigoDxPrincipal\": \"enim irure\",\n      \"n10CodigoDestinoUsuarioEgreso\": \"dolore do enim ad\",\n      \"n11CodigoDxCausaMuerte\": \"in nostrud qui incididunt\",\n      \"n12FechaEgreso\": \"1998-05-23T14:31:50.813Z\",\n      \"n13Consecutivo\": -92327802\n    },\n    {\n      \"idRecienNacido\": -33945248,\n      \"idUsuario\": 35370144,\n      \"n01CodigoPrestador\": \"ut\",\n      \"n02TipoDocumentoIdentificacion\": \"in ut\",\n      \"n03NumeroDocumentoIdentificacion\": \"sit aliquip voluptate\",\n      \"n04FechaNacimiento\": \"1957-03-07T16:26:57.743Z\",\n      \"n05EdadGestacional\": -15518287,\n      \"n06NumeroConsultasCuidadoPrenatal\": 35735834,\n      \"n07CodigoSexoBiologico\": \"adipisicing et sit mollit\",\n      \"n08Peso\": -72058462,\n      \"n09CodigoDxPrincipal\": \"culpa\",\n      \"n10CodigoDestinoUsuarioEgreso\": \"quis laborum ut labore\",\n      \"n11CodigoDxCausaMuerte\": \"tempor Dui\",\n      \"n12FechaEgreso\": \"1986-08-19T12:57:54.211Z\",\n      \"n13Consecutivo\": -19092045\n    }\n  ],\n  \"ripsUrgencia\": [\n    {\n      \"idUrgencia\": 2180555,\n      \"idUsuario\": 31115071,\n      \"r01CodigoPrestador\": \"do\",\n      \"r02FechaInicioAtencion\": \"1980-06-29T08:02:13.758Z\",\n      \"r03CausaMotivoAtencion\": \"consequat Excepteur aliqua\",\n      \"r04CodigoDxPrincipal\": \"Lorem sed ali\",\n      \"r05CodigoDxPrincipalEgreso\": \"Excepteur\",\n      \"r06CodigoDxRelacionadoEgreso1\": \"velit\",\n      \"r07CodigoDxRelacionadoEgreso2\": \"dolore\",\n      \"r08CodigoDxRelacionadoEgreso3\": \"elit Excepteur qui\",\n      \"r09CondicionDestinoUsuarioEgreso\": \"eu Lorem esse\",\n      \"r10CodigoDxCausaMuerte\": \"do occaecat\",\n      \"r11FechaEgreso\": \"1946-10-30T22:33:27.468Z\",\n      \"r12Consecutivo\": -1567258\n    },\n    {\n      \"idUrgencia\": -89180890,\n      \"idUsuario\": -74479062,\n      \"r01CodigoPrestador\": \"incididunt do ve\",\n      \"r02FechaInicioAtencion\": \"1965-06-28T22:24:43.227Z\",\n      \"r03CausaMotivoAtencion\": \"id\",\n      \"r04CodigoDxPrincipal\": \"in exercitation\",\n      \"r05CodigoDxPrincipalEgreso\": \"in id consectetur aliqua\",\n      \"r06CodigoDxRelacionadoEgreso1\": \"sed Excepteur\",\n      \"r07CodigoDxRelacionadoEgreso2\": \"non cupidatat adip\",\n      \"r08CodigoDxRelacionadoEgreso3\": \"voluptate in laborum\",\n      \"r09CondicionDestinoUsuarioEgreso\": \"dolor lab\",\n      \"r10CodigoDxCausaMuerte\": \"mollit dolore ut adipisicing\",\n      \"r11FechaEgreso\": \"2022-08-12T20:48:53.269Z\",\n      \"r12Consecutivo\": 97885882\n    }\n  ]\n}"
+										}
+									]
+								}
+							]
+						},
+						{
+							"name": "/api/RipsUsuarios",
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "text/plain"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/api/RipsUsuarios?idTransaccion=39307634&numeroDocumentoIdentificacion=veniam in magna&numeroPagina=15041647&registrosPorPagina=15041647",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"api",
+										"RipsUsuarios"
+									],
+									"query": [
+										{
+											"key": "idTransaccion",
+											"value": "39307634"
+										},
+										{
+											"key": "numeroDocumentoIdentificacion",
+											"value": "veniam in magna"
+										},
+										{
+											"key": "numeroPagina",
+											"value": "15041647"
+										},
+										{
+											"key": "registrosPorPagina",
+											"value": "15041647"
+										}
+									]
+								}
+							},
+							"response": [
+								{
+									"name": "Success",
+									"originalRequest": {
+										"method": "GET",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "text/plain"
+											},
+											{
+												"key": "Authorization",
+												"value": "Bearer <token>",
+												"description": "Added as a part of security scheme: bearer"
+											}
+										],
+										"url": {
+											"raw": "{{baseUrl}}/api/RipsUsuarios?idTransaccion=39307634&numeroDocumentoIdentificacion=veniam in magna&numeroPagina=15041647&registrosPorPagina=15041647",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"api",
+												"RipsUsuarios"
+											],
+											"query": [
+												{
+													"key": "idTransaccion",
+													"value": "39307634"
+												},
+												{
+													"key": "numeroDocumentoIdentificacion",
+													"value": "veniam in magna"
+												},
+												{
+													"key": "numeroPagina",
+													"value": "15041647"
+												},
+												{
+													"key": "registrosPorPagina",
+													"value": "15041647"
+												}
+											]
+										}
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										}
+									],
+									"cookie": [],
+									"body": "{\n  \"paginaActual\": -36320715,\n  \"registrosPorPagina\": 52903553,\n  \"totalRegistros\": -24299867,\n  \"totalPaginas\": 4101878,\n  \"resultado\": [\n    {\n      \"idUsuario\": -56329642,\n      \"idTransaccion\": 26151950,\n      \"u01TipoDocumentoIdentificacion\": \"deserunt officia laboris\",\n      \"u02NumeroDocumentoIdentificacion\": \"reprehenderit adipis\",\n      \"u03TipoUsuario\": \"esse irure\",\n      \"u04FechaNacimiento\": \"1978-09-24T09:32:17.918Z\",\n      \"u05CodigoSexo\": \"d\",\n      \"u06CodigoPaisResidencia\": 17328451,\n      \"u07CodigoMunicipioResidencia\": \"tempor esse nisi\",\n      \"u08CodigoZonaTerritorialResidencia\": \"ea\",\n      \"u09Incapacidad\": \"dolore\",\n      \"u10Consecutivo\": -71145117\n    },\n    {\n      \"idUsuario\": 4799905,\n      \"idTransaccion\": 90791361,\n      \"u01TipoDocumentoIdentificacion\": \"ad aliqua ea\",\n      \"u02NumeroDocumentoIdentificacion\": \"nostrud sint dolor\",\n      \"u03TipoUsuario\": \"ex esse\",\n      \"u04FechaNacimiento\": \"2002-11-15T16:05:31.906Z\",\n      \"u05CodigoSexo\": \"ut consectetur irure proid\",\n      \"u06CodigoPaisResidencia\": 64340614,\n      \"u07CodigoMunicipioResidencia\": \"est in labore incididunt amet\",\n      \"u08CodigoZonaTerritorialResidencia\": \"qui dolore anim occaecat\",\n      \"u09Incapacidad\": \"incididunt culpa ex\",\n      \"u10Consecutivo\": -16724715\n    }\n  ]\n}"
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "SeguimientoFacturaGlosa",
+					"item": [
+						{
+							"name": "{IdSeguimientoFacturaGlosa}",
+							"item": [
+								{
+									"name": "/api/SeguimientoFacturaGlosa/:IdSeguimientoFacturaGlosa",
+									"request": {
+										"method": "GET",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "text/plain"
+											}
+										],
+										"url": {
+											"raw": "{{baseUrl}}/api/SeguimientoFacturaGlosa/:IdSeguimientoFacturaGlosa",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"api",
+												"SeguimientoFacturaGlosa",
+												":IdSeguimientoFacturaGlosa"
+											],
+											"variable": [
+												{
+													"key": "IdSeguimientoFacturaGlosa",
+													"value": "39307634",
+													"description": "(Required) "
+												}
+											]
+										}
+									},
+									"response": [
+										{
+											"name": "Success",
+											"originalRequest": {
+												"method": "GET",
+												"header": [
+													{
+														"key": "Accept",
+														"value": "text/plain"
+													},
+													{
+														"key": "Authorization",
+														"value": "Bearer <token>",
+														"description": "Added as a part of security scheme: bearer"
+													}
+												],
+												"url": {
+													"raw": "{{baseUrl}}/api/SeguimientoFacturaGlosa/:IdSeguimientoFacturaGlosa",
+													"host": [
+														"{{baseUrl}}"
+													],
+													"path": [
+														"api",
+														"SeguimientoFacturaGlosa",
+														":IdSeguimientoFacturaGlosa"
+													],
+													"variable": [
+														{
+															"key": "IdSeguimientoFacturaGlosa"
+														}
+													]
+												}
+											},
+											"status": "OK",
+											"code": 200,
+											"_postman_previewlanguage": "json",
+											"header": [
+												{
+													"key": "Content-Type",
+													"value": "application/json"
+												}
+											],
+											"cookie": [],
+											"body": "{\n  \"idSeguimientoFacturaGlosa\": -41237102,\n  \"idFactura\": 19951857,\n  \"idConsulta\": 47100810,\n  \"idHospitalizacion\": -56322682,\n  \"idMedicamento\": 29898452,\n  \"idOtroServicio\": 17074687,\n  \"idProcedimiento\": 38844051,\n  \"idRecienNacido\": 94772924,\n  \"idUrgencia\": 47291760,\n  \"idUsuario\": 3190587,\n  \"valorGlosa\": 80059909.27712741,\n  \"observacion\": \"sunt\",\n  \"idSeguimientoTipoCodigoGlosa\": \"id reprehenderit\",\n  \"descripcionSeguimientoTipoCodigoGlosa\": \"dolore culpa\",\n  \"fechaCreacion\": \"1996-11-05T03:47:54.971Z\",\n  \"usuarioCreacion\": \"et cill\",\n  \"fechaRespuesta\": \"1969-07-11T18:15:09.711Z\",\n  \"usuarioRespuesta\": \"elit magna ea reprehenderit\",\n  \"idSeguimientoTipoCodigoRespuesta\": \"ad nostrud nisi est\",\n  \"descripcionSeguimientoTipoCodigoRespuesta\": \"laboru\",\n  \"usuarioReporte\": \"eu anim sunt sint\",\n  \"fechaReporte\": \"2014-11-09T15:44:28.997Z\"\n}"
+										}
+									]
+								}
+							]
+						},
+						{
+							"name": "ByIdFactura",
+							"item": [
+								{
+									"name": "{IdFactura}",
+									"item": [
+										{
+											"name": "/api/SeguimientoFacturaGlosa/ByIdFactura/:IdFactura",
+											"request": {
+												"method": "GET",
+												"header": [
+													{
+														"key": "Accept",
+														"value": "text/plain"
+													}
+												],
+												"url": {
+													"raw": "{{baseUrl}}/api/SeguimientoFacturaGlosa/ByIdFactura/:IdFactura",
+													"host": [
+														"{{baseUrl}}"
+													],
+													"path": [
+														"api",
+														"SeguimientoFacturaGlosa",
+														"ByIdFactura",
+														":IdFactura"
+													],
+													"variable": [
+														{
+															"key": "IdFactura",
+															"value": "39307634",
+															"description": "(Required) "
+														}
+													]
+												}
+											},
+											"response": [
+												{
+													"name": "Success",
+													"originalRequest": {
+														"method": "GET",
+														"header": [
+															{
+																"key": "Accept",
+																"value": "text/plain"
+															},
+															{
+																"key": "Authorization",
+																"value": "Bearer <token>",
+																"description": "Added as a part of security scheme: bearer"
+															}
+														],
+														"url": {
+															"raw": "{{baseUrl}}/api/SeguimientoFacturaGlosa/ByIdFactura/:IdFactura",
+															"host": [
+																"{{baseUrl}}"
+															],
+															"path": [
+																"api",
+																"SeguimientoFacturaGlosa",
+																"ByIdFactura",
+																":IdFactura"
+															],
+															"variable": [
+																{
+																	"key": "IdFactura"
+																}
+															]
+														}
+													},
+													"status": "OK",
+													"code": 200,
+													"_postman_previewlanguage": "json",
+													"header": [
+														{
+															"key": "Content-Type",
+															"value": "application/json"
+														}
+													],
+													"cookie": [],
+													"body": "{\n  \"idSeguimientoFacturaGlosa\": 99574616,\n  \"idFactura\": -61280152,\n  \"idConsulta\": -70112680,\n  \"idHospitalizacion\": 44921119,\n  \"idMedicamento\": -86961671,\n  \"idOtroServicio\": 17483712,\n  \"idProcedimiento\": -14799612,\n  \"idRecienNacido\": 83826695,\n  \"idUrgencia\": 72896370,\n  \"idUsuario\": 74801821,\n  \"valorGlosa\": -59349965.29325312,\n  \"observacion\": \"adipisicing labore Lorem consectetur\",\n  \"idSeguimientoTipoCodigoGlosa\": \"labore ullamco amet sed\",\n  \"descripcionSeguimientoTipoCodigoGlosa\": \"ea deserunt exercitation tempor\",\n  \"fechaCreacion\": \"1996-07-29T03:17:38.885Z\",\n  \"usuarioCreacion\": \"dolore\",\n  \"fechaRespuesta\": \"1985-01-01T13:07:55.931Z\",\n  \"usuarioRespuesta\": \"in consequat fugiat in\",\n  \"idSeguimientoTipoCodigoRespuesta\": \"sed do amet\",\n  \"descripcionSeguimientoTipoCodigoRespuesta\": \"nisi sint culpa non\",\n  \"usuarioReporte\": \"id of\",\n  \"fechaReporte\": \"2022-01-08T06:45:47.895Z\",\n  \"anexo\": \"incididunt consectetur ad\"\n}"
+												}
+											]
+										}
+									]
+								}
+							]
+						},
+						{
+							"name": "Resumen",
+							"item": [
+								{
+									"name": "ByIdFactura",
+									"item": [
+										{
+											"name": "{IdFactura}",
+											"item": [
+												{
+													"name": "/api/SeguimientoFacturaGlosa/Resumen/ByIdFactura/:IdFactura",
+													"request": {
+														"method": "GET",
+														"header": [
+															{
+																"key": "Accept",
+																"value": "text/plain"
+															}
+														],
+														"url": {
+															"raw": "{{baseUrl}}/api/SeguimientoFacturaGlosa/Resumen/ByIdFactura/:IdFactura",
+															"host": [
+																"{{baseUrl}}"
+															],
+															"path": [
+																"api",
+																"SeguimientoFacturaGlosa",
+																"Resumen",
+																"ByIdFactura",
+																":IdFactura"
+															],
+															"variable": [
+																{
+																	"key": "IdFactura",
+																	"value": "39307634",
+																	"description": "(Required) "
+																}
+															]
+														}
+													},
+													"response": [
+														{
+															"name": "Success",
+															"originalRequest": {
+																"method": "GET",
+																"header": [
+																	{
+																		"key": "Accept",
+																		"value": "text/plain"
+																	},
+																	{
+																		"key": "Authorization",
+																		"value": "Bearer <token>",
+																		"description": "Added as a part of security scheme: bearer"
+																	}
+																],
+																"url": {
+																	"raw": "{{baseUrl}}/api/SeguimientoFacturaGlosa/Resumen/ByIdFactura/:IdFactura",
+																	"host": [
+																		"{{baseUrl}}"
+																	],
+																	"path": [
+																		"api",
+																		"SeguimientoFacturaGlosa",
+																		"Resumen",
+																		"ByIdFactura",
+																		":IdFactura"
+																	],
+																	"variable": [
+																		{
+																			"key": "IdFactura"
+																		}
+																	]
+																}
+															},
+															"status": "OK",
+															"code": 200,
+															"_postman_previewlanguage": "json",
+															"header": [
+																{
+																	"key": "Content-Type",
+																	"value": "application/json"
+																}
+															],
+															"cookie": [],
+															"body": "{\n  \"conteoIdSeguimientoFacturaGlosa\": -82550054,\n  \"conteoIdFactura\": -3852431,\n  \"conteoIdConsulta\": -67530778,\n  \"conteoIdHospitalizacion\": 94305894,\n  \"conteoIdMedicamento\": -22179971,\n  \"conteoIdOtroServicio\": 71163359,\n  \"conteoIdProcedimiento\": -74718508,\n  \"conteoIdRecienNacido\": 31566932,\n  \"conteoIdUrgencia\": 72547079,\n  \"conteoIdUsuario\": 2958978,\n  \"conteoRespuestas\": 90030516\n}"
+														}
+													]
+												}
+											]
+										}
+									]
+								}
+							]
+						},
+						{
+							"name": "Masivo",
+							"item": [
+								{
+									"name": "/api/SeguimientoFacturaGlosa/Masivo",
+									"request": {
+										"method": "POST",
+										"header": [
+											{
+												"key": "Content-Type",
+												"value": "application/json"
+											},
+											{
+												"key": "Accept",
+												"value": "text/plain"
+											}
+										],
+										"body": {
+											"mode": "raw",
+											"raw": "{\n  \"listaGlosas\": [\n    {\n      \"idFactura\": 56896331,\n      \"idConsulta\": 28673892,\n      \"idHospitalizacion\": -7323743,\n      \"idMedicamento\": -53345684,\n      \"idOtroServicio\": 38482843,\n      \"idProcedimiento\": 87450733,\n      \"idRecienNacido\": -32826371,\n      \"idUrgencia\": 96707772,\n      \"idUsuario\": 70961470,\n      \"valorGlosa\": -30869411.125979558,\n      \"idSeguimientoTipoCodigoGlosa\": \"minim magna dolor\",\n      \"observacion\": \"incididunt culpa\",\n      \"fechaCreacion\": \"2005-08-21T11:16:58.975Z\"\n    },\n    {\n      \"idFactura\": -63226915,\n      \"idConsulta\": -26803864,\n      \"idHospitalizacion\": -22769474,\n      \"idMedicamento\": 75118321,\n      \"idOtroServicio\": -78713821,\n      \"idProcedimiento\": -51430933,\n      \"idRecienNacido\": 65776260,\n      \"idUrgencia\": 64167982,\n      \"idUsuario\": -7780694,\n      \"valorGlosa\": -79719421.52331164,\n      \"idSeguimientoTipoCodigoGlosa\": \"dolor ullamco officia in\",\n      \"observacion\": \"est culpa minim \",\n      \"fechaCreacion\": \"1979-10-14T02:08:09.263Z\"\n    }\n  ]\n}",
+											"options": {
+												"raw": {
+													"headerFamily": "json",
+													"language": "json"
+												}
+											}
+										},
+										"url": {
+											"raw": "{{baseUrl}}/api/SeguimientoFacturaGlosa/Masivo",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"api",
+												"SeguimientoFacturaGlosa",
+												"Masivo"
+											]
+										}
+									},
+									"response": [
+										{
+											"name": "Success",
+											"originalRequest": {
+												"method": "POST",
+												"header": [
+													{
+														"key": "Content-Type",
+														"value": "application/json"
+													},
+													{
+														"key": "Accept",
+														"value": "text/plain"
+													},
+													{
+														"key": "Authorization",
+														"value": "Bearer <token>",
+														"description": "Added as a part of security scheme: bearer"
+													}
+												],
+												"body": {
+													"mode": "raw",
+													"raw": "{\n  \"listaGlosas\": [\n    {\n      \"idFactura\": 56896331,\n      \"idConsulta\": 28673892,\n      \"idHospitalizacion\": -7323743,\n      \"idMedicamento\": -53345684,\n      \"idOtroServicio\": 38482843,\n      \"idProcedimiento\": 87450733,\n      \"idRecienNacido\": -32826371,\n      \"idUrgencia\": 96707772,\n      \"idUsuario\": 70961470,\n      \"valorGlosa\": -30869411.125979558,\n      \"idSeguimientoTipoCodigoGlosa\": \"minim magna dolor\",\n      \"observacion\": \"incididunt culpa\",\n      \"fechaCreacion\": \"2005-08-21T11:16:58.975Z\"\n    },\n    {\n      \"idFactura\": -63226915,\n      \"idConsulta\": -26803864,\n      \"idHospitalizacion\": -22769474,\n      \"idMedicamento\": 75118321,\n      \"idOtroServicio\": -78713821,\n      \"idProcedimiento\": -51430933,\n      \"idRecienNacido\": 65776260,\n      \"idUrgencia\": 64167982,\n      \"idUsuario\": -7780694,\n      \"valorGlosa\": -79719421.52331164,\n      \"idSeguimientoTipoCodigoGlosa\": \"dolor ullamco officia in\",\n      \"observacion\": \"est culpa minim \",\n      \"fechaCreacion\": \"1979-10-14T02:08:09.263Z\"\n    }\n  ]\n}",
+													"options": {
+														"raw": {
+															"headerFamily": "json",
+															"language": "json"
+														}
+													}
+												},
+												"url": {
+													"raw": "{{baseUrl}}/api/SeguimientoFacturaGlosa/Masivo",
+													"host": [
+														"{{baseUrl}}"
+													],
+													"path": [
+														"api",
+														"SeguimientoFacturaGlosa",
+														"Masivo"
+													]
+												}
+											},
+											"status": "OK",
+											"code": 200,
+											"_postman_previewlanguage": "json",
+											"header": [
+												{
+													"key": "Content-Type",
+													"value": "application/json"
+												}
+											],
+											"cookie": [],
+											"body": "{\n  \"idSeguimientoFacturaGlosa\": -8769957,\n  \"idFactura\": -55558876,\n  \"idConsulta\": -22348918,\n  \"idHospitalizacion\": 14117786,\n  \"idMedicamento\": 42318778,\n  \"idOtroServicio\": -47010454,\n  \"idProcedimiento\": -87484699,\n  \"idRecienNacido\": -41592104,\n  \"idUrgencia\": 28734801,\n  \"idUsuario\": -94216931,\n  \"valorGlosa\": -71035561.51008558,\n  \"idSeguimientoTipoCodigoGlosa\": \"eiusmod dolor sint qui nostrud\",\n  \"observacion\": \"mollit sunt\",\n  \"fechaCreacion\": \"2006-11-11T21:02:17.912Z\",\n  \"fechaReporte\": \"2017-03-02T12:41:52.777Z\"\n}"
+										}
+									]
+								}
+							]
+						},
+						{
+							"name": "Respuesta",
+							"item": [
+								{
+									"name": "/api/SeguimientoFacturaGlosa/Respuesta",
+									"request": {
+										"method": "PUT",
+										"header": [
+											{
+												"key": "Content-Type",
+												"value": "application/json"
+											},
+											{
+												"key": "Accept",
+												"value": "text/plain"
+											}
+										],
+										"body": {
+											"mode": "raw",
+											"raw": "{\n  \"idSeguimientoFacturaGlosa\": -56114923,\n  \"idSeguimientoTipoCodigoRespuesta\": \"laborum proident culp\"\n}",
+											"options": {
+												"raw": {
+													"headerFamily": "json",
+													"language": "json"
+												}
+											}
+										},
+										"url": {
+											"raw": "{{baseUrl}}/api/SeguimientoFacturaGlosa/Respuesta",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"api",
+												"SeguimientoFacturaGlosa",
+												"Respuesta"
+											]
+										}
+									},
+									"response": [
+										{
+											"name": "Success",
+											"originalRequest": {
+												"method": "PUT",
+												"header": [
+													{
+														"key": "Content-Type",
+														"value": "application/json"
+													},
+													{
+														"key": "Accept",
+														"value": "text/plain"
+													},
+													{
+														"key": "Authorization",
+														"value": "Bearer <token>",
+														"description": "Added as a part of security scheme: bearer"
+													}
+												],
+												"body": {
+													"mode": "raw",
+													"raw": "{\n  \"idSeguimientoFacturaGlosa\": -56114923,\n  \"idSeguimientoTipoCodigoRespuesta\": \"laborum proident culp\"\n}",
+													"options": {
+														"raw": {
+															"headerFamily": "json",
+															"language": "json"
+														}
+													}
+												},
+												"url": {
+													"raw": "{{baseUrl}}/api/SeguimientoFacturaGlosa/Respuesta",
+													"host": [
+														"{{baseUrl}}"
+													],
+													"path": [
+														"api",
+														"SeguimientoFacturaGlosa",
+														"Respuesta"
+													]
+												}
+											},
+											"status": "OK",
+											"code": 200,
+											"_postman_previewlanguage": "json",
+											"header": [
+												{
+													"key": "Content-Type",
+													"value": "application/json"
+												}
+											],
+											"cookie": [],
+											"body": "{\n  \"idSeguimientoFacturaGlosa\": -17267242\n}"
+										}
+									]
+								}
+							]
+						},
+						{
+							"name": "/api/SeguimientoFacturaGlosa",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json"
+									},
+									{
+										"key": "Accept",
+										"value": "text/plain"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"idFactura\": -77011832,\n  \"idConsulta\": -73685359,\n  \"idHospitalizacion\": -76282970,\n  \"idMedicamento\": -90506155,\n  \"idOtroServicio\": -43429253,\n  \"idProcedimiento\": 96935554,\n  \"idRecienNacido\": 76151398,\n  \"idUrgencia\": 67387251,\n  \"idUsuario\": 51640581,\n  \"valorGlosa\": -57243059.54344824,\n  \"idSeguimientoTipoCodigoGlosa\": \"ipsum aliquip Duis cillum\",\n  \"observacion\": \"in id mollit\",\n  \"fechaCreacion\": \"1988-03-23T21:13:43.660Z\"\n}",
+									"options": {
+										"raw": {
+											"headerFamily": "json",
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/api/SeguimientoFacturaGlosa",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"api",
+										"SeguimientoFacturaGlosa"
+									]
+								}
+							},
+							"response": [
+								{
+									"name": "Success",
+									"originalRequest": {
+										"method": "POST",
+										"header": [
+											{
+												"key": "Content-Type",
+												"value": "application/json"
+											},
+											{
+												"key": "Accept",
+												"value": "text/plain"
+											},
+											{
+												"key": "Authorization",
+												"value": "Bearer <token>",
+												"description": "Added as a part of security scheme: bearer"
+											}
+										],
+										"body": {
+											"mode": "raw",
+											"raw": "{\n  \"idFactura\": -77011832,\n  \"idConsulta\": -73685359,\n  \"idHospitalizacion\": -76282970,\n  \"idMedicamento\": -90506155,\n  \"idOtroServicio\": -43429253,\n  \"idProcedimiento\": 96935554,\n  \"idRecienNacido\": 76151398,\n  \"idUrgencia\": 67387251,\n  \"idUsuario\": 51640581,\n  \"valorGlosa\": -57243059.54344824,\n  \"idSeguimientoTipoCodigoGlosa\": \"ipsum aliquip Duis cillum\",\n  \"observacion\": \"in id mollit\",\n  \"fechaCreacion\": \"1988-03-23T21:13:43.660Z\"\n}",
+											"options": {
+												"raw": {
+													"headerFamily": "json",
+													"language": "json"
+												}
+											}
+										},
+										"url": {
+											"raw": "{{baseUrl}}/api/SeguimientoFacturaGlosa",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"api",
+												"SeguimientoFacturaGlosa"
+											]
+										}
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "json",
+									"header": [
+										{
+											"key": "Content-Type",
+											"value": "application/json"
+										}
+									],
+									"cookie": [],
+									"body": "{\n  \"idSeguimientoFacturaGlosa\": -17267242\n}"
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "SeguimientoTipoCodigo",
+					"item": [
+						{
+							"name": "ByGrupo",
+							"item": [
+								{
+									"name": "/api/SeguimientoTipoCodigo/ByGrupo",
+									"request": {
+										"method": "GET",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "text/plain"
+											}
+										],
+										"url": {
+											"raw": "{{baseUrl}}/api/SeguimientoTipoCodigo/ByGrupo?Grupo=veniam in magna&Nivel=15041647&IdSeguimientoTipoCodigoPadre=veniam in magna",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"api",
+												"SeguimientoTipoCodigo",
+												"ByGrupo"
+											],
+											"query": [
+												{
+													"key": "Grupo",
+													"value": "veniam in magna"
+												},
+												{
+													"key": "Nivel",
+													"value": "15041647"
+												},
+												{
+													"key": "IdSeguimientoTipoCodigoPadre",
+													"value": "veniam in magna"
+												}
+											]
+										}
+									},
+									"response": [
+										{
+											"name": "Success",
+											"originalRequest": {
+												"method": "GET",
+												"header": [
+													{
+														"key": "Accept",
+														"value": "text/plain"
+													},
+													{
+														"key": "Authorization",
+														"value": "Bearer <token>",
+														"description": "Added as a part of security scheme: bearer"
+													}
+												],
+												"url": {
+													"raw": "{{baseUrl}}/api/SeguimientoTipoCodigo/ByGrupo?Grupo=veniam in magna&Nivel=15041647&IdSeguimientoTipoCodigoPadre=veniam in magna",
+													"host": [
+														"{{baseUrl}}"
+													],
+													"path": [
+														"api",
+														"SeguimientoTipoCodigo",
+														"ByGrupo"
+													],
+													"query": [
+														{
+															"key": "Grupo",
+															"value": "veniam in magna"
+														},
+														{
+															"key": "Nivel",
+															"value": "15041647"
+														},
+														{
+															"key": "IdSeguimientoTipoCodigoPadre",
+															"value": "veniam in magna"
+														}
+													]
+												}
+											},
+											"status": "OK",
+											"code": 200,
+											"_postman_previewlanguage": "json",
+											"header": [
+												{
+													"key": "Content-Type",
+													"value": "application/json"
+												}
+											],
+											"cookie": [],
+											"body": "{\n  \"idSeguimientoTipoCodigo\": \"quis fug\",\n  \"idSeguimientoTipoCodigoPadre\": \"veniam eiusmod laborum\",\n  \"descripcion\": \"enim deserunt\",\n  \"nivel\": -62325197\n}"
+										}
+									]
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "WeatherForecast",
+			"item": [
+				{
+					"name": "Get Weather Forecast",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "text/plain"
+							}
+						],
+						"url": {
+							"raw": "{{baseUrl}}/WeatherForecast",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"WeatherForecast"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "Success",
+							"originalRequest": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "text/plain"
+									},
+									{
+										"key": "Authorization",
+										"value": "Bearer <token>",
+										"description": "Added as a part of security scheme: bearer"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/WeatherForecast",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"WeatherForecast"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								}
+							],
+							"cookie": [],
+							"body": "[\n  {\n    \"date\": {\n      \"year\": 44658299,\n      \"month\": -54042462,\n      \"day\": 91759389,\n      \"dayOfWeek\": 5,\n      \"dayOfYear\": 23522479,\n      \"dayNumber\": 30944712\n    },\n    \"temperatureC\": 27417395,\n    \"temperatureF\": -53567547,\n    \"summary\": \"irure minim fugiat nostrud\"\n  },\n  {\n    \"date\": {\n      \"year\": 53260927,\n      \"month\": -65032793,\n      \"day\": 9673002,\n      \"dayOfWeek\": 2,\n      \"dayOfYear\": 32093764,\n      \"dayNumber\": 13813618\n    },\n    \"temperatureC\": 89321303,\n    \"temperatureF\": -2715859,\n    \"summary\": \"proident eiusmod\"\n  }\n]"
+						}
+					]
+				}
+			]
+		}
+	],
+	"auth": {
+		"type": "bearer",
+		"bearer": [
+			{
+				"key": "token",
+				"value": "{{bearerToken}}",
+				"type": "string"
+			}
+		]
+	},
+	"variable": [
+		{
+			"key": "baseUrl",
+			"value": "/"
+		}
+	]
+}

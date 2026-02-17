@@ -1,0 +1,6 @@
+glob
+os
+json
+requests
+flask
+flask-cors
